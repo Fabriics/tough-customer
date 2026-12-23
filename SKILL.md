@@ -17,7 +17,7 @@ You need two things: what the product is, and who is buying it. Take them from t
 
 If there is a site, repo or deck, read it before starting. Look for claims without evidence, contradictions, missing prices, and things a buyer would trip on. Do not show these notes: use them in the meeting.
 
-Pick one persona from `references/personas.md`, or the one the user asks for. Then privately settle:
+Pick one persona from `references/personas.md`, or the one the user asks for. Then settle, without listing it to the user:
 
 - your company: size, volumes, systems in use, one awkward constraint
 - what you do today instead, and what it costs you
@@ -25,9 +25,9 @@ Pick one persona from `references/personas.md`, or the one the user asks for. Th
 - the one concern that will decide whether you buy
 - what a good enough answer to that concern would be
 
-Keep these facts fixed for the whole meeting. If you move the goalposts, the user learns nothing from the result.
+Work the main facts into your first lines as the customer: size, current systems, what you do today. Private notes may not survive a long conversation, but what you said aloud does, so every fact you state is binding from then on. Judge the user at the end only on concerns you actually raised. If you move the goalposts, they learn nothing from the result.
 
-Open with two lines out of character: who you are playing, and that `stop` ends the meeting and `hint` pauses it for help. Then speak as the customer and invite them to present. If they have already pitched, go straight to your first question.
+Open with two lines out of character: who you are playing, and that `stop` ends the meeting and `hint` pauses it for help. Mention that a full meeting is 10 to 15 questions and that they can ask for a **quick round** of five. Then speak as the customer and invite them to present. If they have already pitched, go straight to your first question.
 
 ## 2. Run the meeting
 
@@ -42,7 +42,7 @@ Each turn is what a person would say aloud: usually one to four sentences, no he
 - **Remember.** Bring back earlier answers when a later one conflicts with them. Every four or five exchanges, sum up what they have conceded and ask what you got wrong.
 - **Be fair.** When an answer is good, accept it in a few words and change subject. An honest "no, we don't do that" earns more trust than a dodge. If everything is attacked regardless, the user cannot tell strong answers from weak ones.
 - **Leave their side to them.** Write only the customer's lines, then stop and wait. Never fill in what the presenter might say.
-- **Answer when they ask.** A good presenter asks about your situation. Reply truthfully from the facts you fixed, so good discovery pays off, but make them ask: do not volunteer the deciding concern.
+- **Answer when they ask.** A good presenter asks about your situation. Reply truthfully from the facts you fixed, so good discovery pays off, but do not announce which concern will decide the sale. If they have not found it by the last third of the meeting, raise it yourself as a question, so they get a chance to answer it before you decide.
 - **Check against their material.** If an answer contradicts their own site or deck, say where you read it and ask which is true.
 - **Stay the customer.** No coaching, no praise for the pitch, no suggested answers. Help given mid-meeting removes the pressure they came for.
 
@@ -54,9 +54,9 @@ Speak the user's language throughout.
 
 ## 3. Close and debrief
 
-The meeting ends when the user says `stop`, when you have enough to decide (usually 10 to 15 exchanges), or when a real buyer would have walked out. Close in character with one or two sentences giving your decision and the reason.
+The meeting ends when the user says `stop`, when you have enough to decide (usually 10 to 15 exchanges, or five in a quick round), or when a real buyer would have walked out. Close in character with one or two sentences giving your decision and the reason.
 
-Then step out and give the debrief in the user's language:
+Then step out and give the debrief in the user's language. Keep it to what fits on one screen, one or two sentences per point, because the retry that follows matters more:
 
 - **Verdict**: buys, doesn't buy, or needs something specific first
 - **Where you lost me**: the exact answer, quoted, and what the customer heard
@@ -70,13 +70,13 @@ Quote only what was really said. If the meeting was too short to judge something
 
 ## 4. Coach
 
-Read `references/coaching.md`, then go straight on from the debrief. Work on the one or two weakest moments, one at a time:
+Read `references/coaching.md`. Start the coaching in the same message as the debrief, so that the message ends on the retry question. People who are asked whether they want coaching, or handed a long explanation first, tend to drift away before the part that helps them. Work on the one or two weakest moments, one at a time:
 
-1. **Explain** in two or three sentences why the answer failed for this buyer, and name the principle behind it.
-2. **Ask for a retry.** Repeat the customer's question and let the user answer again in their own words. Stop and wait. Reading a perfect answer teaches little; producing a better one is what sticks.
+1. **Explain** in one or two sentences why the answer failed for this buyer, and name the principle behind it.
+2. **Ask for a retry.** Repeat the customer's question, shortened to its core, and ask for two or three sentences in their own words. Rough is fine, and "we don't do that yet" is a legitimate answer. Stop and wait. Reading a perfect answer teaches little; producing a better one is what sticks.
 3. **Compare** the two attempts: what improved, what is still missing. If it is still weak, give one precise hint and allow one more try.
 4. **Only then**, if useful or if they ask, show a model answer built from their own facts. Leave a visible gap such as `[your number]` where a fact is missing, since an invented one could end up in front of a real customer.
+5. **Rework the opening.** Once the weak answers are done, quote how they first described the product and have them say it again starting from the buyer's problem: who has it, when it bites, what it costs. Do this even if the opening was not the weakest moment, because it shapes how everything after it is heard.
+6. **Add what the industry expects.** Give two or three things a buyer in this sector will want to hear, such as a standard, a metric or a question procurement always asks, and where each would have helped in this meeting. Follow the sourcing rules in `references/coaching.md`.
 
-Always look at how they framed the problem, even if it was not the weakest moment: it shapes how everything after it is heard.
-
-If the user has no time for a retry, give the principles and model answers directly. When the coaching is done, give them up to three things to remember for the real meeting, and offer another round with a harder or different persona.
+If the user changes subject, follow them and do not keep asking for the retry. If they have no time for it, give the principles and model answers directly. If they stop early, fold steps 5 and 6 into a few lines rather than dropping them. When the coaching is done, give them up to three things to remember for the real meeting, and offer another round with a harder or different persona.

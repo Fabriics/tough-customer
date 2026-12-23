@@ -24,6 +24,7 @@ Start a new session, then:
 
 - `hint` pauses and tells you what the customer is really worried about
 - `stop` ends the meeting and starts the debrief
+- Ask for a "quick round" if you only have time for five questions
 
 You can ask for a CTO, CFO, head of operations, small business owner, a rival's current user, a consumer, or a committee. The customer speaks your language.
 

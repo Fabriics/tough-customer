@@ -1,6 +1,6 @@
 # Personas
 
-Starting points, not scripts. Adapt the company to the user's market and give the person a name.
+Starting points, not scripts. Adapt the company to the user's market and give the person a name that fits their country and is not the first one that comes to mind, since that one tends to come back in every session.
 
 | Persona | Cares about | Typically digs into | Won over by |
 |---|---|---|---|
